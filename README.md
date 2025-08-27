@@ -1,0 +1,7 @@
+Este proyecto busca analizar la viabilidad de la inversión en el mercado de la soya 🌾. Utilizaremos técnicas de análisis de datos, aprendizaje automático y visualización para predecir los precios futuros y evaluar los factores de riesgo clave. El objetivo final es proporcionar una recomendación fundamentada a un fondo de inversión sobre si invertir o no en este commodity.
+
+This project seeks to analyze the viability of investing in the soybean market. We will use data analysis, machine learning, and visualization techniques to predict future prices and assess key risk factors. The ultimate goal is to provide an investment fund with an informed recommendation on whether or not to invest in this commodity.
+
+Ce projet cherche à analyser la viabilité de l’inversion sur le marché du soja 🌾. Utilisez des techniques d'analyse de données, d'apprentissage automatique et de visualisation pour prédire les prix futurs et évaluer les facteurs de risque de la clé. L’objectif final est de proposer une recommandation fondamentale pour un fond d’inversion sur si vous inversez ou non ce produit.
+
+This project is solely for portfolio purposes, as I personally and morally do not consider investing in such an important food and speculating in the soybean market to be appropriate.
